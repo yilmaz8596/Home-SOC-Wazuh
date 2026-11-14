@@ -1,0 +1,2 @@
+<!-- Configuration EXCERPT; add inside existing <syscheck> on Windows agent. -->
+<directories check_all="yes" realtime="yes">C:\SOC-Lab</directories>

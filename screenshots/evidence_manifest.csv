@@ -1,0 +1,8 @@
+file,description,status
+01_fim_recent_events.png,"FIM dashboard: added, modified, deleted",captured 2026-11-07
+02_threat_hunting_windows_events.png,Wazuh threat hunting event overview,captured 2026-11-07
+03_wazuh_4625_document_part1.png,Wazuh failed login JSON details,captured 2026-11-07
+04_wazuh_4625_rule_part2.png,"Wazuh rule, description and MITRE mapping",captured 2026-11-07
+05_wazuh_4625_document_part3.png,Wazuh alert metadata and timestamp,captured 2026-11-07
+06_windows_failed_login_event_part1.png,"Windows net use error 1326, event ID 4625",captured 2026-11-07
+07_windows_failed_login_event_part2.png,Windows event details: source address and NTLM,captured 2026-11-07

@@ -1,0 +1,77 @@
+# Home SOC & Wazuh Lab — Git ignore rules
+# Keep README, PowerShell scripts, XML configuration excerpts,
+# sanitized evidence, and selected screenshots under version control.
+
+# Operating-system / editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files and local caches
+*.tmp
+*.temp
+*.bak
+*.old
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual machine images and snapshots (never commit lab disks)
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.qcow2
+*.ova
+*.ovf
+*.iso
+*.vmem
+*.vmsn
+*.vmsd
+*.vmss
+*.nvram
+*.vmx
+*.vmxf
+
+# Secrets and private credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*secret*.txt
+*password*.txt
+*token*.txt
+
+# Local raw logs, exports, and backup files — review/sanitize before publishing
+*.log
+*.log.*
+*.evtx
+*.etl
+*.dmp
+*.dump
+*.pcap
+*.pcapng
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Wazuh/OpenSearch local operational data
+wazuh-data/
+opensearch-data/
+local-backups/
+
+# NOTE: Intentionally NOT ignored:
+# README.md, scripts/*.ps1, configurations/*.xml,
+# detection-scenarios/*.md, screenshots/*.png,
+# screenshots/evidence_manifest.csv, architecture/*.mmd.
