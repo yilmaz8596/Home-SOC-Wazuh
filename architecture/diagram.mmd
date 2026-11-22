@@ -1,3 +1,7 @@
-flowchart TD
-  A[Windows 10 · Windows10-SOC] -->|Wazuh agent TCP 1514| B[Ubuntu Server · Wazuh]
-  K[Kali Linux · future testing] -.->|Isolated lab tests| A
+flowchart LR
+    K["Kali Linux VM<br/>192.168.224.129<br/>Authorized Hydra RDP tests"]
+    W["Windows 10 Pro VM<br/>192.168.224.130<br/>Windows10-SOC / Wazuh Agent"]
+    M["Ubuntu Server VM<br/>192.168.224.137<br/>Wazuh Manager + Indexer + Dashboard"]
+    K -->|"RDP login attempts / TCP 3389"| W
+    W -->|"4625 audit events / TCP 1514"| M
+    M -->|"5 failures from one IP / 60s"| A["Rule 100104<br/>Level 10 alert"]

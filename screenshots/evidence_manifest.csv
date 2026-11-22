@@ -6,3 +6,6 @@ file,description,status
 05_wazuh_4625_document_part3.png,Wazuh alert metadata and timestamp,captured 2026-11-07
 06_windows_failed_login_event_part1.png,"Windows net use error 1326, event ID 4625",captured 2026-11-07
 07_windows_failed_login_event_part2.png,Windows event details: source address and NTLM,captured 2026-11-07
+08_wazuh_60122_failed_authentication.png,Wazuh Threat Hunting: six level-5 60122 failed-login alerts on Windows10-SOC at 20:13 on 2026-11-21,user-supplied screenshot Nov 21 2026
+09_wazuh_100104_level10_alert.png,Wazuh Threat Hunting: one custom 100104 Level-10 correlation alert at 20:56 on 2026-11-21,user-supplied screenshot Nov 21 2026
+10_wazuh_rules_manager_100104.png,Wazuh Rules Manager: custom rule 100104 listed in local_rules.xml Level 10,user-supplied screenshot Nov 22 2026

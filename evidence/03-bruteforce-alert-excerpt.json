@@ -1,0 +1,83 @@
+{
+  "evidence_type": "curated_extract_from_observed_wazuh_alert",
+  "case": "Scenario 03 — RDP Brute-Force Correlation",
+  "source_index": "wazuh-alerts-4.x-2026.11.21",
+  "alert_timestamp_utc": "2026-11-21T17:56:09.650+0000",
+  "agent": {
+    "name": "Windows10-SOC",
+    "id": "001",
+    "ip": "192.168.224.130"
+  },
+  "rule": {
+    "id": "100104",
+    "level": 10,
+    "frequency": 5,
+    "firedtimes": 1,
+    "description": "TechBiz LAB - Possible brute-force attack: repeated Windows login failures from the same source IP",
+    "groups": [
+      "windows",
+      "authentication_failed",
+      "brute_force"
+    ],
+    "mitre": {
+      "technique": [
+        "Brute Force"
+      ],
+      "id": [
+        "T1110"
+      ],
+      "tactic": [
+        "Credential Access"
+      ]
+    }
+  },
+  "triggering_event": {
+    "windows_event_id": "4625",
+    "event_record_id": "21223",
+    "event_system_time_utc": "2026-11-21T17:56:09.7872109Z",
+    "source_ip": "192.168.224.129",
+    "account": "SOC-Lab-Invalid",
+    "logon_type": "3",
+    "authentication_package": "NTLM",
+    "status": "0xc000006d",
+    "substatus": "0xc0000064"
+  },
+  "correlated_windows_events": [
+    {
+      "event_record_id": "21219",
+      "system_time_utc": "2026-11-21T17:56:01.3640014Z",
+      "event_id": "4625",
+      "source_ip": "192.168.224.129",
+      "account": "SOC-Lab-Invalid"
+    },
+    {
+      "event_record_id": "21220",
+      "system_time_utc": "2026-11-21T17:56:03.4911307Z",
+      "event_id": "4625",
+      "source_ip": "192.168.224.129",
+      "account": "SOC-Lab-Invalid"
+    },
+    {
+      "event_record_id": "21221",
+      "system_time_utc": "2026-11-21T17:56:05.5867238Z",
+      "event_id": "4625",
+      "source_ip": "192.168.224.129",
+      "account": "SOC-Lab-Invalid"
+    },
+    {
+      "event_record_id": "21222",
+      "system_time_utc": "2026-11-21T17:56:07.6799141Z",
+      "event_id": "4625",
+      "source_ip": "192.168.224.129",
+      "account": "SOC-Lab-Invalid"
+    },
+    {
+      "event_record_id": "21223",
+      "system_time_utc": "2026-11-21T17:56:09.7872109Z",
+      "event_id": "4625",
+      "source_ip": "192.168.224.129",
+      "account": "SOC-Lab-Invalid"
+    }
+  ],
+  "scope_note": "Curated fields only, not the original full Wazuh export. Five records: four prior events plus the triggering event. No successful login established."
+}
