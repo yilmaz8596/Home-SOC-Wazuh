@@ -217,7 +217,7 @@ Home_SOC_Wazuh_Portfolio/
 - [ ] Verify a **Sysmon-specific event and a custom rule alert in Wazuh** end to end.
 - [x] Add screenshots of baseline failures, the Level 10 detection, and the rule-manager listing to Scenario 03.
 
-[Sysmon integration runbook](runbooks/03-sysmon-process-monitoring.md)
+[Sysmon integration runbook](runbooks/04-sysmon-process-monitoring.md)
 
 ## Evidence, limitations, and responsible use
 
