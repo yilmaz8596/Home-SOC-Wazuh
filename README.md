@@ -156,7 +156,7 @@ On **November 21, 2026**, the exported Wazuh alert showed **rule `100104`**, **L
 
 **Files:** [Full case study and event timeline](detection-scenarios/03-rdp-brute-force-correlation.md) · [Rule 100104 XML](configurations/rdp-bruteforce-rule-100104.xml) · [Sanitized alert JSON](evidence/03-bruteforce-alert-excerpt.json) · [Controlled test script](scripts/03-hydra-rdp-bruteforce-lab.sh) · [Incident response runbook](runbooks/03-brute-force-incident-response.md)
 
-## Scenario 04 — Sysmon Process Monitoring (in progress)
+## Scenario 04 — Sysmon Process Monitoring
 
 **Status:** **Partial verification only.** On the Windows 11 **physical host**, Sysmon recorded **Event ID 1** for a benign Notepad process launched from PowerShell. The Windows 11 Wazuh agent (`Windows11-Host`) successfully enrolled and connected to the Ubuntu manager. After correcting extra whitespace in the event-channel name, its log reported:
 
