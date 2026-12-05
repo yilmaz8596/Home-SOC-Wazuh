@@ -1,4 +1,4 @@
-# Planned Scenario 03 — Sysmon Process Creation Telemetry
+# Runbook 04 — Sysmon Process Creation Telemetry
 
 **Status:** Not yet executed. This is a runbook, not evidence of a completed investigation.
 
