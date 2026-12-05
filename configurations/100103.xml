@@ -1,0 +1,11 @@
+<!-- Verified custom Wazuh rule, installed as /var/ossec/etc/rules/100103.xml.
+     Laboratory validation only: Notepad is a benign application, not malware.
+     This rule detects a process image ending in notepad.exe across applicable agents. -->
+<group name="windows,sysmon,lab_validation,">
+  <rule id="100103" level="5">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.image" type="pcre2">(?i)notepad\.exe$</field>
+    <description>LAB - Sysmon Event 1: Notepad process creation detected</description>
+    <group>process_creation,</group>
+  </rule>
+</group>

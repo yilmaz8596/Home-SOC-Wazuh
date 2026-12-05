@@ -1,0 +1,47 @@
+{
+  "evidence_type": "curated_extract_of_user_provided_wazuh_alert",
+  "case": "Scenario 04 — Sysmon Event 1: Notepad Process Creation",
+  "source_index": "wazuh-alerts-4.x-2026.12.05",
+  "wazuh_alert_id": "1796489494.12165136",
+  "alert_timestamp_utc": "2026-12-05T16:51:34.741+0000",
+  "alert_timestamp_turkiye": "2026-12-05 19:51:34.741 UTC+03:00",
+  "agent": {
+    "id": "002",
+    "name": "Windows11-Host",
+    "ip": "192.168.224.1"
+  },
+  "manager": {
+    "name": "ubuntuwazuh"
+  },
+  "rule": {
+    "id": "100103",
+    "level": 5,
+    "firedtimes": 1,
+    "description": "LAB - Sysmon Event 1: Notepad process creation detected",
+    "groups": [
+      "windows",
+      "sysmon",
+      "lab_validation",
+      "process_creation"
+    ]
+  },
+  "event": {
+    "provider": "Microsoft-Windows-Sysmon",
+    "channel": "Microsoft-Windows-Sysmon/Operational",
+    "event_id": "1",
+    "event_record_id": "108166",
+    "system_time_utc": "2026-12-05T16:51:34.4207360Z",
+    "process_creation_utc": "2026-12-05 16:51:34.416",
+    "image": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2607.14.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+    "command_line": "\"C:\\WINDOWS\\system32\\notepad.exe\"",
+    "process_id": "75720",
+    "process_guid": "{64e6cfba-4116-6b14-d54c-010000005300}",
+    "parent_image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "parent_command_line": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\"",
+    "parent_process_id": "60644",
+    "parent_process_guid": "{64e6cfba-400a-6b14-ad4c-010000005300}",
+    "integrity_level": "High",
+    "hashes": "SHA256=03745E9E21684C0E6D9FDC50D91CAA0935F4BAF50F626C11987AB7D6991D58D1"
+  },
+  "scope_and_limitations": "Curated from user-supplied exported Wazuh JSON; not complete raw log. Benign execution of Notepad launched from PowerShell. No malicious behavior or production deployment is established."
+}
