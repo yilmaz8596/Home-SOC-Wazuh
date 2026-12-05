@@ -1,0 +1,42 @@
+{
+  "evidence_type": "curated_summary_from_existing_case_study_not_original_alert_export",
+  "scenario": "01-file-integrity-monitoring",
+  "date": "2026-11-07",
+  "timezone": "Europe/Istanbul",
+  "agent": {
+    "name": "Windows10-SOC"
+  },
+  "monitored_path": "C:\\SOC-Lab\\test.txt",
+  "observed_events": [
+    {
+      "local_time": "08:34:42.828",
+      "action": "created",
+      "wazuh_rule_id": "554",
+      "alert_level": 5,
+      "rule_description": "File added to the system"
+    },
+    {
+      "local_time": "08:35:20.655",
+      "action": "modified",
+      "wazuh_rule_id": "550",
+      "alert_level": 7,
+      "rule_description": "Integrity checksum changed"
+    },
+    {
+      "local_time": "08:35:54.978",
+      "action": "deleted",
+      "wazuh_rule_id": "553",
+      "alert_level": 7,
+      "rule_description": "File deleted"
+    }
+  ],
+  "verified_scenario_result": "3 of 3 intentional changes produced FIM alerts",
+  "source_documents": [
+    "detection-scenarios/01-file-integrity-monitoring.md",
+    "screenshots/01_fim_recent_events.png"
+  ],
+  "limitations": [
+    "No original raw alert JSON provided in this evidence package",
+    "No proven process attribution or file coverage beyond configured directory"
+  ]
+}

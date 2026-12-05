@@ -1,0 +1,43 @@
+{
+  "evidence_type": "curated_summary_from_existing_case_study_not_original_alert_export",
+  "scenario": "02-failed-windows-authentication",
+  "date": "2026-11-07",
+  "local_time": "09:20:36",
+  "timezone": "Europe/Istanbul",
+  "agent": {
+    "name": "Windows10-SOC",
+    "id": "001",
+    "computer": "DESKTOP-BJLFGCS"
+  },
+  "windows_event": {
+    "event_id": 4625,
+    "event_record_id": 15230,
+    "system_time_utc": "2026-11-07T06:20:36.9030055Z",
+    "source_ip": "127.0.0.1",
+    "target_user": "SOC-Lab-Invalid",
+    "logon_type": 3,
+    "auth_package": "NTLM",
+    "logon_process": "NtLmSsp",
+    "status": "0xC000006D",
+    "substatus": "0xC0000064"
+  },
+  "wazuh_alert": {
+    "rule_id": "60122",
+    "level": 5,
+    "timestamp_utc": "2026-11-07T06:20:37.896Z",
+    "index": "wazuh-alerts-4.x-2026.11.07"
+  },
+  "disposition": "Benign true positive — intentional localhost failed authentication",
+  "source_documents": [
+    "detection-scenarios/02-failed-windows-authentication.md",
+    "screenshots/03_wazuh_4625_document_part1.png",
+    "screenshots/04_wazuh_4625_rule_part2.png",
+    "screenshots/05_wazuh_4625_document_part3.png",
+    "screenshots/06_windows_failed_login_event_part1.png",
+    "screenshots/07_windows_failed_login_event_part2.png"
+  ],
+  "limitations": [
+    "No original raw Wazuh alert JSON supplied for recovery",
+    "Single failed logon does not establish brute force or compromise"
+  ]
+}
