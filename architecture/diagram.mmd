@@ -1,7 +1,12 @@
 flowchart LR
-    K["Kali Linux VM<br/>192.168.224.129<br/>Authorized Hydra RDP tests"]
-    W["Windows 10 Pro VM<br/>192.168.224.130<br/>Windows10-SOC / Wazuh Agent"]
-    M["Ubuntu Server VM<br/>192.168.224.137<br/>Wazuh Manager + Indexer + Dashboard"]
-    K -->|"RDP login attempts / TCP 3389"| W
-    W -->|"4625 audit events / TCP 1514"| M
-    M -->|"5 failures from one IP / 60s"| A["Rule 100104<br/>Level 10 alert"]
+    K["Kali Linux VM<br/>192.168.224.129<br/>Authorized RDP lab test"]
+    W10["Windows 10 Pro VM<br/>192.168.224.130<br/>Windows10-SOC / agent 001"]
+    W11["Windows 11 physical host<br/>192.168.224.1<br/>Windows11-Host / Sysmon / agent 002"]
+    M["Ubuntu Wazuh Server VM<br/>192.168.224.137<br/>Manager, Indexer, Dashboard"]
+    A["Rule 100104<br/>Level 10 / T1110<br/>5 failures, same IP"]
+    B["Rule 100103<br/>Level 5<br/>Notepad Process Create"]
+    K -->|"Authorized RDP attempts / TCP 3389"| W10
+    W10 -->|"Windows Security 4625 / Wazuh agent"| M
+    W11 -->|"Sysmon Event ID 1 / Wazuh agent"| M
+    M --> A
+    M --> B
